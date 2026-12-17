@@ -11,8 +11,15 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+```try:
+    print(lis[5])
+except:
+    print("You're out of list range")
+```
 
 ## Output
+<img width="712" height="309" alt="743257880-5e4cf5fa-e561-46d9-a4f2-29644f62ccfb" src="https://github.com/user-attachments/assets/c1cdfb95-fb1b-4fd4-89e9-e44c94548359" />
+
 
 ## Result
+The program executes successfully.
